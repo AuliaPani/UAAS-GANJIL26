@@ -1,0 +1,185 @@
+body{
+  background-color: #ffe6f2;
+  margin: 0;
+  font-family: Arial;
+  padding: 12px;
+}
+
+.navigasi{
+  background-color: #ffd6ea;
+  padding: 10px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+h1{
+  background-color: #ff80bf;
+  color: white;
+  padding: 12px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* FOTO PROFIL DOANG YANG BULET */
+.foto-profil, .kartu-profil img{
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ff80bf;
+  display: block;
+  margin: 0 auto;
+}
+
+/* GALERI JANGAN BULET - KOTAK LUCU AJA */
+.galeri-container, .menu-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background-color: white;
+  border: 3px solid #ffb3d9;
+  border-radius: 25px;
+  padding: 15px;
+}
+
+.galeri-item, .menu-card{
+  background: white;
+  border-radius: 15px;
+  padding: 8px;
+  box-shadow: 0px 3px 8px #ffcce6;
+}
+
+.galeri-item img, .menu-card img{
+  width: 100% !important;
+  height: 120px !important;
+  border-radius: 15px !important; /* INI KOTAK BUKAN BULET */
+  object-fit: cover;
+  border: none !important;
+}
+/* KONTAK AESTHETIC */
+.kartu-kontak{
+  background-color: white;
+  border-radius: 25px;
+  border: 3px solid #ffb3d9;
+  padding: 20px;
+  margin-top: 15px;
+  box-shadow: 0px 6px 15px #ffcce6;
+}
+
+.kartu-kontak h2{
+  text-align: center;
+  color: #ff4da6;
+  margin: 0;
+  font-size: 20px;
+  background: none;
+}
+
+.deskripsi{
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin: 10px 0 15px 0;
+}
+
+.tombol-sosmed{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn-wa, .btn-github{
+  padding: 10px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+}
+
+.btn-wa{
+  background-color: #ff80bf;
+}
+
+.btn-github{
+  background-color: #9e7bb5;
+}
+
+.form-aesthetic{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-aesthetic input{
+  padding: 12px;
+  border-radius: 15px;
+  border: 2px solid #ffd6ea;
+  background-color: #fff0f7;
+  font-family: Arial;
+}
+
+.form-aesthetic input::placeholder{
+  color: #ffb3d9;
+}
+
+.form-aesthetic button{
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  background-color: #ff80bf;
+  color: white;
+  font-weight: bold;
+  font-family: Arial;
+}
+.kartu-biodata{
+  background-color: white !important;
+  border-radius: 25px !important;
+  border: 3px solid #ffb3d9 !important;
+  padding: 25px 15px !important;
+  margin-top: 15px !important;
+  display: flex !important;
+  flex-direction: column !important; /* INI KUNCI JADI ATAS-BAWAH */
+  align-items: center !important;
+  text-align: center !important;
+  box-shadow: 0px 4px 10px #ffcce6;
+}
+
+.kartu-biodata img{
+  width: 130px !important;
+  height: 130px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  border: 4px solid #ff8ec7 !important;
+  margin-bottom: 15px !important;
+}
+
+.kartu-biodata .teks-biodata,
+.kartu-biodata h2, .kartu-biodata p{
+  text-align: center !important;
+}
+
+/* TOMBOL PINK BIAR MATCH SAMA PROFIL */
+.btn-pink{
+  background-color: #ff8ec7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+h1, h2, h3, p, div {
+  text-align: center;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+}
+
+#input-makanan {
+  width:2em;
+}

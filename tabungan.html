@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navigasi">
+        <a href="index.html" class="aktif">Beranda</a> |
+        <a href="kontak.html">kontak</a> |
+        <a href="galeri.html">galeri</a>
+        <a herf="tabugan.html"class="aktif">tabugan</a>
+    </nav>  
+    <h1>mini Game</h1>
+    <div class="card">
+        
+    <!-- Area game -->
+    <div class="kartu-profil">
+        <h2>tabugan siswa</h2>
+        <p>koprasi siswa insan cemerlang</p>
+        <img id="foto-koin" src="koin1.jpg" alt="" width="150px"
+        <h2 id="status-koin"> mulai kaya </h2>
+        <p>Rp : <b id="teks-porsi" >0</b></p>
+        
+        <p>
+    <input type="number" id="input-koin" value="1">
+        <button onclick="tabung()"> tabung </button> 
+        <p/>
+        
+        
+        <button onclick="tarik()">tarik uang
+        (-1)</button>
+        
+        
+        <p>
+            <button onclick="reset()">Reset permainan</button>
+        </p>
+    </div>
+    
+    
+    <!--humbugkan ke file javascrift terpisah-->
+    <script src="minigame.js"></script>
+</body>
+
+</html>
